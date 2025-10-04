@@ -1,0 +1,57 @@
+ A summery of job posts on linkedin on qa automation in united states 
+
+            The number of jobs posted on indeed on QA Automation in united states is: 954 
+
+            The number of jobs posted on indeed on QA Automation in united states this month only is: 573 
+
+            The number of jobs posted on indeed on QA Automation in united states this week only is: 331 
+
+            The percentage of Remote jobs is 19.49685534591195%
+
+            The percentage of Hybrid is 0.0%
+
+            The percentage of Onsite level jobs is 82.70440251572327%
+
+            The percentage of full time jobs is 47.48427672955975%
+
+            The percentage of part time  jobs is 0.0%
+
+            The percentage of contrcat jobs is 16.771488469601678%
+ A summery of job posts on linkedin on qa automation in united kingdom 
+
+            The number of jobs posted on indeed on QA Automation in united kingdom is: 374 
+
+            The number of jobs posted on indeed on QA Automation in united kingdom this month only is: 182 
+
+            The number of jobs posted on indeed on QA Automation in united kingdom this week only is: 67 
+
+            The percentage of Remote jobs is 5.080213903743315%
+
+            The percentage of Hybrid is 0.0%
+
+            The percentage of Onsite level jobs is 95.18716577540107%
+
+            The percentage of full time jobs is 26.203208556149733%
+
+            The percentage of part time  jobs is 0.0%
+
+            The percentage of contrcat jobs is 0.0%
+ A summery of job posts on linkedin on qa automation in india 
+
+            The number of jobs posted on indeed on QA Automation in india is: 884 
+
+            The number of jobs posted on indeed on QA Automation in india this month only is: 292 
+
+            The number of jobs posted on indeed on QA Automation in india this week only is: 114 
+
+            The percentage of Remote jobs is 4.072398190045249%
+
+            The percentage of Hybrid is 0.0%
+
+            The percentage of Onsite level jobs is 96.04072398190046%
+
+            The percentage of full time jobs is 43.665158371040725%
+
+            The percentage of part time  jobs is 0.0%
+
+            The percentage of contrcat jobs is 0.0%
